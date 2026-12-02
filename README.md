@@ -7,7 +7,7 @@
 
 # Hafiz Ahmad Shirzad
 
-### Full-Stack Developer | Software Engineer
+### Software Engineer | Computer Science Student
 
 Building reliable software solutions through thoughtful engineering, clean architecture, and practical problem-solving.
 
@@ -33,14 +33,14 @@ Building reliable web applications and database-driven business systems.
 
 ## About Me
 
-I'm a Computer Science student at **Kandahar University** and a Full-Stack Developer interested in building practical, maintainable software systems.
+I'm a Computer Science student at **Kandahar University**, focused on software engineering and building practical, maintainable software systems.
 
 My primary focus is backend development, API design, relational databases, and business application architecture. I also enjoy building responsive frontend interfaces and connecting them to well-structured backend services.
 
 I'm particularly interested in understanding how software systems work internally, from database design and business logic to API architecture, authentication, and deployment.
 
 - 🎓 **Education:** BSc in Computer Science, Kandahar University
-- 💻 **Professional focus:** Full-Stack Development and Backend Engineering
+- 💻 **Professional focus:** Software Engineering and Backend Engineering
 - 🏗️ **Building:** Business management systems and practical web applications
 - 📚 **Currently learning:** Software architecture, advanced Laravel, TypeScript, and production engineering
 - 🎯 **Long-term goal:** Become a Software Engineer and Software Architect
@@ -102,7 +102,7 @@ A management application designed around business operations, with Laravel as it
 
 A business management application focused on event operations, customers, purchases, finance, staff, and reporting.
 
-**Focus:** System design · Full-stack architecture · Database-driven workflows
+**Focus:** System design · Application architecture · Database-driven workflows
 
 ### Afghanistan Weather Analytics
 **Data Warehousing & Analytics**
