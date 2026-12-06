@@ -26,29 +26,29 @@ My interests include API architecture, system design, authentication, and data e
 
 ## Technical Stack
 
-Technologies I work with and explore through my projects.
+My current development stack and technologies explored through personal and academic projects.
 
 | Area | Technologies |
 | :--- | :--- |
-| Languages | PHP · JavaScript · TypeScript · Python · SQL |
-| Frontend | React · Tailwind CSS · HTML5 · CSS3 |
-| Backend | Laravel · Node.js · Express · FastAPI |
-| Databases | PostgreSQL · MongoDB · SQL Server · SQLite |
-| Data access | Eloquent · Prisma · Mongoose · SQLAlchemy |
-| Tools | Git · GitHub · Postman · Vite · VS Code |
+| Languages | JavaScript · PHP · SQL |
+| Frontend | HTML5 · CSS3 · React.js · Tailwind CSS |
+| Backend | Laravel · Node.js · Express.js |
+| Databases | PostgreSQL · MongoDB · SQL Server |
+| Development tools | Git · GitHub · Postman · Vite · VS Code |
+| Additional project experience | Python · FastAPI · SQLite · Prisma · Mongoose · SQLAlchemy |
+| Currently learning | React.js · Tailwind CSS · Node.js · Express.js · TypeScript · Advanced Laravel · Software Architecture · System Design |
 
 <div align="center">
 
-<img src="https://cdn.simpleicons.org/php" width="30" height="30" alt="php" />
-<img src="https://cdn.simpleicons.org/laravel" width="30" height="30" alt="laravel" />
 <img src="https://cdn.simpleicons.org/javascript" width="30" height="30" alt="javascript" />
-<img src="https://cdn.simpleicons.org/typescript" width="30" height="30" alt="typescript" />
+<img src="https://cdn.simpleicons.org/php" width="30" height="30" alt="php" />
+<img src="https://cdn.simpleicons.org/html5" width="30" height="30" alt="html5" />
+<img src="https://cdn.simpleicons.org/css3" width="30" height="30" alt="css3" />
 <img src="https://cdn.simpleicons.org/react" width="30" height="30" alt="react" />
 <img src="https://cdn.simpleicons.org/tailwindcss" width="30" height="30" alt="tailwindcss" />
+<img src="https://cdn.simpleicons.org/laravel" width="30" height="30" alt="laravel" />
 <img src="https://cdn.simpleicons.org/nodedotjs" width="30" height="30" alt="nodedotjs" />
 <img src="https://cdn.simpleicons.org/express" width="30" height="30" alt="express" />
-<img src="https://cdn.simpleicons.org/python" width="30" height="30" alt="python" />
-<img src="https://cdn.simpleicons.org/fastapi" width="30" height="30" alt="fastapi" />
 <img src="https://cdn.simpleicons.org/postgresql" width="30" height="30" alt="postgresql" />
 <img src="https://cdn.simpleicons.org/mongodb" width="30" height="30" alt="mongodb" />
 <img src="https://cdn.simpleicons.org/git" width="30" height="30" alt="git" />
