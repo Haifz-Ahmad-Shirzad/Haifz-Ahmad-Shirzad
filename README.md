@@ -30,17 +30,19 @@ My current development stack and technologies explored through personal and acad
 
 | Area | Technologies |
 | :--- | :--- |
-| Languages | JavaScript · PHP · SQL |
+| Languages | JavaScript · Python · PHP · SQL |
 | Frontend | HTML5 · CSS3 · React.js · Tailwind CSS |
 | Backend | Laravel · Node.js · Express.js |
-| Databases | PostgreSQL · MongoDB · SQL Server |
+| Databases | MySQL · PostgreSQL · MongoDB · SQL Server |
 | Development tools | Git · GitHub · Postman · Vite · VS Code |
 | Additional project experience | Python · FastAPI · SQLite · Prisma · Mongoose · SQLAlchemy |
-| Currently learning | React.js · Tailwind CSS · Node.js · Express.js · TypeScript · Advanced Laravel · Software Architecture · System Design |
+| Currently learning | TypeScript · Advanced Laravel · Software Architecture · System Design |
 
 <div align="center">
 
 <img src="https://cdn.simpleicons.org/javascript" width="30" height="30" alt="javascript" />
+<img src="https://cdn.simpleicons.org/python" width="30" height="30" alt="Python" />
+<img src="https://cdn.simpleicons.org/mysql" width="30" height="30" alt="MySQL" />
 <img src="https://cdn.simpleicons.org/php" width="30" height="30" alt="php" />
 <img src="https://cdn.simpleicons.org/html5" width="30" height="30" alt="html5" />
 <img src="https://cdn.simpleicons.org/css3" width="30" height="30" alt="css3" />
