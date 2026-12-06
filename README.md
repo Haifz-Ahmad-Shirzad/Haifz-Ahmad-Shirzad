@@ -20,9 +20,11 @@ Building maintainable web applications, APIs, and database-driven systems.
 
 ## About Me
 
-I'm a Computer Science student at **Kandahar University** with a focus on full-stack software engineering. I enjoy turning business requirements into practical applications, from responsive interfaces to backend services and database models.
+I'm a Computer Science student at **Kandahar University** and previously worked as a frontend developer at luilala.com in Kandahar.
 
-My interests include API architecture, system design, authentication, and data engineering. My long-term goal is to become a senior software engineer and software architect.
+I focus on full-stack web development, with particular interests in backend services, API design, relational databases, and business application architecture.
+
+My goal is to grow into a senior full-stack software engineer with a strong foundation in software architecture and system design.
 
 ## Technical Stack
 
@@ -35,46 +37,49 @@ My current development stack and technologies explored through personal and acad
 | Backend | Laravel · Node.js · Express.js |
 | Databases | MySQL · PostgreSQL · MongoDB · SQL Server |
 | Development tools | Git · GitHub · Postman · Vite · VS Code |
-| Additional project experience | Python · FastAPI · SQLite · Prisma · Mongoose · SQLAlchemy |
+| Additional project experience | FastAPI · SQLite · Prisma · Mongoose · SQLAlchemy |
 | Currently learning | TypeScript · Advanced Laravel · Software Architecture · System Design |
 
 <div align="center">
 
-<img src="https://cdn.simpleicons.org/javascript" width="30" height="30" alt="javascript" />
-<img src="https://cdn.simpleicons.org/python" width="30" height="30" alt="Python" />
-<img src="https://cdn.simpleicons.org/mysql" width="30" height="30" alt="MySQL" />
-<img src="https://cdn.simpleicons.org/php" width="30" height="30" alt="php" />
-<img src="https://cdn.simpleicons.org/html5" width="30" height="30" alt="html5" />
-<img src="https://cdn.simpleicons.org/css3" width="30" height="30" alt="css3" />
-<img src="https://cdn.simpleicons.org/react" width="30" height="30" alt="react" />
-<img src="https://cdn.simpleicons.org/tailwindcss" width="30" height="30" alt="tailwindcss" />
-<img src="https://cdn.simpleicons.org/laravel" width="30" height="30" alt="laravel" />
-<img src="https://cdn.simpleicons.org/nodedotjs" width="30" height="30" alt="nodedotjs" />
-<img src="https://cdn.simpleicons.org/express" width="30" height="30" alt="express" />
-<img src="https://cdn.simpleicons.org/postgresql" width="30" height="30" alt="postgresql" />
-<img src="https://cdn.simpleicons.org/mongodb" width="30" height="30" alt="mongodb" />
-<img src="https://cdn.simpleicons.org/git" width="30" height="30" alt="git" />
+<img src="https://skillicons.dev/icons?i=js,py,php,html,css,react,tailwind,laravel,nodejs,express,mysql,postgres,mongodb,git,github,vite&perline=8" alt="Development technology icons" />
 
 </div>
 
 ## Featured Projects
 
-| Project | Engineering focus | Technology stack |
-| :--- | :--- | :--- |
-| [Sarafi Management System](https://github.com/Haifz-Ahmad-Shirzad/Sarafi-Management-System) | Business workflows and application architecture | Laravel tooling, React ecosystem, Tailwind CSS |
-| [Afghanistan Weather Analytics](https://github.com/Haifz-Ahmad-Shirzad/afghanistan-weather-analytics) | Data warehousing, ETL and analytical reporting using synthetic weather data | Python, SQL Server, T-SQL |
-| [Zirak AI](https://github.com/Haifz-Ahmad-Shirzad/zirak-ai) | AI integration and full-stack application development | React, Express, OpenAI SDK, Google GenAI SDK |
+### [Sarafi Management System](https://github.com/Haifz-Ahmad-Shirzad/Sarafi-Management-System)
 
-## Engineering Principles
+Business management application focused on structured workflows and frontend-backend integration.
+
+**Stack:** Laravel tooling · React ecosystem · Tailwind CSS · TanStack Query
+
+### [Afghanistan Weather Analytics](https://github.com/Haifz-Ahmad-Shirzad/afghanistan-weather-analytics)
+
+Academic data engineering project using synthetic weather observations, ETL pipelines, dimensional modeling, and a bronze, silver, and gold data warehouse.
+
+**Stack:** Python · SQL Server · T-SQL · FastAPI · React
+
+### [Zirak AI](https://github.com/Haifz-Ahmad-Shirzad/zirak-ai)
+
+Full-stack AI application with a React interface and an Express backend integrating OpenAI and Google generative AI SDKs.
+
+**Stack:** React · Tailwind CSS · Node.js · Express
+
+### [Portfolio Website](https://github.com/Haifz-Ahmad-Shirzad/HafizPortfolioWebsite)
+
+Personal portfolio presenting my projects and professional background.
+
+**Stack:** React · Tailwind CSS · Vite · EmailJS
+
+[Explore portfolio](https://hafiz-portfolio-website.vercel.app/)
+
+## Engineering Approach
 
 - Write readable, maintainable code with clear separation of concerns.
 - Design APIs and database models around application requirements.
 - Consider security, validation, and error handling throughout development.
 - Use version control, documentation, and testing to improve reliability.
-
-## Currently Learning
-
-Advanced Laravel · TypeScript · Software Architecture · System Design · Production Engineering
 
 ## GitHub Activity
 
