@@ -181,18 +181,6 @@ I’m studying Laravel queues, database indexing, and system design to improve h
 
 ## GitHub activity
 
-<details>
-<summary>View GitHub statistics and language usage</summary>
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Haifz-Ahmad-Shirzad&show_icons=true&hide_border=true&bg_color=0B1730&title_color=EAF2FC&text_color=C6D6E8&icon_color=74A8D4" alt="GitHub activity statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Haifz-Ahmad-Shirzad&layout=compact&hide_border=true&bg_color=0B1730&title_color=EAF2FC&text_color=C6D6E8" alt="Repository language distribution" />
-
-</div>
-
-</details>
-
 [Recent contributions](https://github.com/Haifz-Ahmad-Shirzad?tab=overview) · [Repositories](https://github.com/Haifz-Ahmad-Shirzad?tab=repositories) · [Stars](https://github.com/Haifz-Ahmad-Shirzad?tab=stars)
 
 ## Get in touch
