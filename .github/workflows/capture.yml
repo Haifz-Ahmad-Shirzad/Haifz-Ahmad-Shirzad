@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 7
     steps:
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
       - name: Render public project interfaces
@@ -70,7 +70,7 @@ jobs:
           echo '<!doctype html><meta charset=utf-8><link rel="stylesheet" href="style.css"><div id="root"></div><script src="app.js"></script>' > web/$i/index.html
           npx esbuild $src/main.$ext --bundle --jsx=automatic --define:import.meta.env='{"VITE_API_URL":"http://localhost:8080"}' --loader:.jpg=dataurl --loader:.png=dataurl --loader:.svg=dataurl --outfile=web/$i/app.js
           npx @tailwindcss/cli -i $src/$css.css -o web/$i/style.css
-          cat web/$i/app.css >> web/$i/style.css
+          test ! -f web/$i/app.css || cat web/$i/app.css >> web/$i/style.css
           done
           python3 -m http.server 8080 -d web &
           node <<'JS'
@@ -95,7 +95,7 @@ jobs:
           await b.close()
           })().catch(e=>{console.error(e);process.exit(1)})
           JS
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: profile-captures
           path: shots/
