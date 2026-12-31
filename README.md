@@ -111,59 +111,87 @@ I’m especially interested in how API design and relational databases work toge
 
 ## Featured projects
 
-Select a screenshot to enlarge it or expand a project’s details to see how it works.
+Select a card to open the project or expand its details to explore the implementation.
 
-<table>
+<table width="100%">
 <tr>
-<td width="50%" valign="top">
-<a href="assets/projects/atlantic.jpg"><img src="assets/projects/atlantic.jpg" width="100%" alt="Atlantic Oil &amp; Lubricants homepage on Railway with engine oils and industrial grease"></a>
-<p><sub>BUSINESS SOFTWARE</sub></p>
-<h3><a href="https://github.com/Haifz-Ahmad-Shirzad/Sarafi-Management-System">Atlantic Oil &amp; Lubricants</a></h3>
-<p>The public site showcases lubricants. The Laravel management system tracks stock, sales, returns, and supplier balances.</p>
-<p><strong>Laravel · PostgreSQL · Blade</strong></p>
+<td width="50%" align="center" valign="top">
+<a href="https://atlantic-oil-lubricants.up.railway.app/"><img src="assets/cards/atlantic.webp" width="100%" alt="Atlantic Oil &amp; Lubricants • Business management • Laravel · PostgreSQL · Blade"></a>
+<br>
+<a href="https://atlantic-oil-lubricants.up.railway.app/"><strong>Live site ↗</strong></a> · <a href="https://github.com/Haifz-Ahmad-Shirzad/Sarafi-Management-System">Code</a> · <a href="assets/projects/atlantic.jpg">Screenshot</a>
 <details>
-<summary><strong>How staff use the system</strong></summary>
-<p>Warehouse staff record incoming stock. Sales staff handle orders and returns. Accountants filter reports by date and export them as PDF or Excel files.</p>
+<summary>Project details</summary>
+<p align="left"><strong>Atlantic Oil &amp; Lubricants</strong><br>Explore the product catalog on the Railway site. In the staff portal, warehouse teams receive stock, sales staff process returns, and accountants export reports to PDF or Excel.</p>
 </details>
-<p><a href="https://github.com/Haifz-Ahmad-Shirzad/Sarafi-Management-System"><img src="https://img.shields.io/badge/Source_code-0B1730?style=for-the-badge" alt="Source code"></a> <a href="https://atlantic-oil-lubricants.up.railway.app/"><img src="https://img.shields.io/badge/Live_site-047857?style=for-the-badge" alt="Live site"></a></p>
 </td>
-<td width="50%" valign="top">
-<a href="assets/projects/weather.jpg"><img src="assets/projects/weather.jpg" width="100%" alt="Afghanistan Weather Analytics data warehouse architecture"></a>
-<p><sub>DATA ENGINEERING</sub></p>
-<h3><a href="https://github.com/Haifz-Ahmad-Shirzad/afghanistan-weather-analytics">Afghanistan Weather Analytics</a></h3>
-<p>Explore seasonal trends and extreme events across Afghanistan using synthetic weather observations.</p>
-<p><strong>Python · SQL Server · FastAPI · React</strong></p>
+<td width="50%" align="center" valign="top">
+<a href="https://afghanistan-weather-analytics-front.vercel.app/#warehouse"><img src="assets/cards/weather.webp" width="100%" alt="Afghanistan Weather Analytics • Data engineering • Python · SQL Server · FastAPI · React"></a>
+<br>
+<a href="https://afghanistan-weather-analytics-front.vercel.app/#warehouse"><strong>Warehouse ↗</strong></a> · <a href="https://github.com/Haifz-Ahmad-Shirzad/afghanistan-weather-analytics">Code</a> · <a href="assets/projects/weather.jpg">Screenshot</a>
 <details>
-<summary><strong>How the data flows</strong></summary>
-<p>An ETL pipeline cleans observations and organizes them into facts and dimensions. The dashboard compares provinces and months. The warehouse view shows the Bronze, Silver, and Gold layers.</p>
+<summary>Project details</summary>
+<p align="left"><strong>Afghanistan Weather Analytics</strong><br>The warehouse view traces synthetic observations from source records through the Bronze, Silver, and Gold layers. The pipeline cleans and groups readings for comparisons across provinces and seasons.</p>
 </details>
-<p><a href="https://github.com/Haifz-Ahmad-Shirzad/afghanistan-weather-analytics"><img src="https://img.shields.io/badge/Source_code-0B1730?style=for-the-badge" alt="Source code"></a> <a href="https://afghanistan-weather-analytics-front.vercel.app/#warehouse"><img src="https://img.shields.io/badge/Warehouse-047857?style=for-the-badge" alt="Warehouse"></a></p>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="assets/projects/zirak.jpg"><img src="assets/projects/zirak.jpg" width="100%" alt="Zirak AI public demo with conversation history and model selector"></a>
-<p><sub>CONVERSATIONAL AI</sub></p>
-<h3><a href="https://github.com/Haifz-Ahmad-Shirzad/zirak-ai">Zirak AI</a></h3>
-<p>The public demo previews the chat interface. The full-stack project supports multiple AI providers and searchable conversations.</p>
-<p><strong>React · Express.js · Node.js</strong></p>
+<td width="50%" align="center" valign="top">
+<a href="https://zirak-ai.b12sites.com/"><img src="assets/cards/zirak.webp" width="100%" alt="Zirak AI • Conversational AI • React · Node.js · Express · Gemini"></a>
+<br>
+<a href="https://zirak-ai.b12sites.com/"><strong>UI demo ↗</strong></a> · <a href="https://github.com/Haifz-Ahmad-Shirzad/zirak-ai">Code</a> · <a href="assets/projects/zirak.jpg">Screenshot</a>
 <details>
-<summary><strong>How a message travels</strong></summary>
-<p>The React client sends a message to an Express API. The server routes the request to a provider such as OpenAI or Gemini and returns the response to the chat.</p>
+<summary>Project details</summary>
+<p align="left"><strong>Zirak AI</strong><br>The demo shows the chat interface. In the full-stack application, users can search earlier conversations and select a provider. The Express API routes messages to services including OpenAI and Gemini.</p>
 </details>
-<p><a href="https://github.com/Haifz-Ahmad-Shirzad/zirak-ai"><img src="https://img.shields.io/badge/Source_code-0B1730?style=for-the-badge" alt="Source code"></a> <a href="https://zirak-ai.b12sites.com/"><img src="https://img.shields.io/badge/UI_demo-047857?style=for-the-badge" alt="UI demo"></a></p>
 </td>
-<td width="50%" valign="top">
-<a href="assets/projects/portfolio.jpg"><img src="assets/projects/portfolio.jpg" width="100%" alt="Hafiz Ahmad Shirzad’s portfolio homepage"></a>
-<p><sub>FRONTEND DEVELOPMENT</sub></p>
-<h3><a href="https://github.com/Haifz-Ahmad-Shirzad/HafizPortfolioWebsite">Personal Portfolio</a></h3>
-<p>Browse my work, education, and experience, or get in touch through the contact form.</p>
-<p><strong>React · Tailwind CSS · Vite · EmailJS</strong></p>
+<td width="50%" align="center" valign="top">
+<a href="https://hafiz-portfolio-website.vercel.app/"><img src="assets/cards/portfolio.webp" width="100%" alt="Personal Portfolio • Frontend development • React · Tailwind CSS · Vite · EmailJS"></a>
+<br>
+<a href="https://hafiz-portfolio-website.vercel.app/"><strong>Live site ↗</strong></a> · <a href="https://github.com/Haifz-Ahmad-Shirzad/HafizPortfolioWebsite">Code</a> · <a href="assets/projects/portfolio.jpg">Screenshot</a>
 <details>
-<summary><strong>How the site works</strong></summary>
-<p>React components organize projects and work history. The theme switcher remembers the visitor’s preference, and EmailJS handles contact form submissions.</p>
+<summary>Project details</summary>
+<p align="left"><strong>Personal Portfolio</strong><br>Visitors can filter featured projects, switch themes, download my CV, and use the contact form. The site stores the theme preference locally and sends form submissions through EmailJS.</p>
 </details>
-<p><a href="https://github.com/Haifz-Ahmad-Shirzad/HafizPortfolioWebsite"><img src="https://img.shields.io/badge/Source_code-0B1730?style=for-the-badge" alt="Source code"></a> <a href="https://hafiz-portfolio-website.vercel.app/"><img src="https://img.shields.io/badge/Live_site-047857?style=for-the-badge" alt="Live site"></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://hafiz-portfolio-website.vercel.app/#projects"><img src="assets/cards/pharmacy.webp" width="100%" alt="Pharmaceutical Wholesale • Inventory management • React · Express · PostgreSQL · Prisma"></a>
+<br>
+<a href="https://hafiz-portfolio-website.vercel.app/#projects"><strong>Portfolio ↗</strong></a> · <a href="assets/cards/pharmacy.webp">Diagram</a>
+<details>
+<summary>Project details</summary>
+<p align="left"><strong>Pharmaceutical Wholesale</strong><br>The Pharmaceutical Wholesale Management System connects supplier records, purchases, and inventory. Staff sign in with role-based permissions to manage products and track stock through a REST API.</p>
+</details>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://hafiz-portfolio-website.vercel.app/#projects"><img src="assets/cards/hewad.webp" width="100%" alt="Hewad Wadan Construction • Final-year project • Web &amp; mobile · 3D plans · Payments"></a>
+<br>
+<a href="https://hafiz-portfolio-website.vercel.app/#projects"><strong>Portfolio ↗</strong></a> · <a href="assets/cards/hewad.webp">Diagram</a>
+<details>
+<summary>Project details</summary>
+<p align="left"><strong>Hewad Wadan Construction</strong><br>My proposed web and mobile application for Hewad Wadan Construction Company matches house plans to land area, room count, and budget. Planned features include 2D and 3D previews, engineer feedback, and test payments.</p>
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://virtual-r-hafiz.vercel.app/"><img src="assets/cards/virtualr.webp" width="100%" alt="VirtualR • Landing page • React · Vite · Tailwind CSS"></a>
+<br>
+<a href="https://virtual-r-hafiz.vercel.app/"><strong>Live site ↗</strong></a> · <a href="https://github.com/Haifz-Ahmad-Shirzad/VirtualRHafiz">Code</a> · <a href="assets/projects/virtualr.jpg">Screenshot</a>
+<details>
+<summary>Project details</summary>
+<p align="left"><strong>VirtualR</strong><br>This responsive landing page introduces a virtual reality development toolkit. Visitors can explore its features, workflow, pricing, and testimonials.</p>
+</details>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://haifz-ahmad-shirzad.github.io/atlantic-oil-website/"><img src="assets/cards/atlantic-site.webp" width="100%" alt="Atlantic Oil Website • Pashto website • HTML · CSS · JavaScript · GitHub Pages"></a>
+<br>
+<a href="https://haifz-ahmad-shirzad.github.io/atlantic-oil-website/"><strong>Live site ↗</strong></a> · <a href="https://github.com/Haifz-Ahmad-Shirzad/atlantic-oil-website">Code</a> · <a href="assets/projects/atlantic-site.jpg">Screenshot</a>
+<details>
+<summary>Project details</summary>
+<p align="left"><strong>Atlantic Oil Website</strong><br>The original static website presents products, services, and company information in Pashto. It uses a right-to-left layout and runs on GitHub Pages.</p>
+</details>
 </td>
 </tr>
 </table>
