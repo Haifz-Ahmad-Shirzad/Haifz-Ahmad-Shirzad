@@ -1,0 +1,102 @@
+name: Capture profile screenshots
+on:
+  push:
+    branches: [profile-screenshots-991ea4]
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Render public project interfaces
+        run: |
+          set -eu
+          mkdir shots
+          mkdir p1; curl -fsSL https://codeload.github.com/Haifz-Ahmad-Shirzad/Sarafi-Management-System/tar.gz/7bf68b588e761b4559c3ef8d5fbff8cc0a5239c3 | tar xz --strip-components=1 -C p1
+          mkdir p2; curl -fsSL https://codeload.github.com/Haifz-Ahmad-Shirzad/afghanistan-weather-analytics/tar.gz/313efd872b26b85d4d9534e0233094badec30df8 | tar xz --strip-components=1 -C p2
+          mkdir p3; curl -fsSL https://codeload.github.com/Haifz-Ahmad-Shirzad/zirak-ai/tar.gz/2f221eae20853bd6f7bb3faa239f92c03e5c79da | tar xz --strip-components=1 -C p3
+          mkdir p4; curl -fsSL https://codeload.github.com/Haifz-Ahmad-Shirzad/HafizPortfolioWebsite/tar.gz/f084fa5a675c7aae9c3b36d52bf7af235660ce13 | tar xz --strip-components=1 -C p4
+          npm install --ignore-scripts --no-audit --no-fund playwright @tailwindcss/cli@4 tailwindcss@4 esbuild react@19 react-dom@19 lucide-react@0.468.0 echarts@5 uuid@11 react-markdown@10 react-syntax-highlighter@16 remark-gfm@4 @emailjs/browser aos react-hot-toast react-icons
+          mkdir -p web/{1,2,3,4}
+          cp p1/server/public/images/{logo,products-all}.webp web/1/
+          cat > web/1/index.html <<'HTML'
+          <!doctype html><meta charset=utf-8><link rel="stylesheet" href="style.css">
+          <body class="home-page"><header class="site-header">
+              <div class="site-header__inner">
+                  <a class="brand" href="" aria-label="Home"><img src="logo.webp" alt="Sarafi Exchange Services"></a>
+                  <input class="menu-toggle" type="checkbox" id="menu-toggle" aria-label="Toggle navigation">
+                  <label class="menu-icon" for="menu-toggle" aria-hidden="true"><span></span><span></span><span></span></label>
+                  <nav class="header-menu" aria-label="Public navigation">
+                      <ul class="nav-links">
+                          <li><a class="is-active" href=""><i class="fas fa-house" aria-hidden="true"></i>Home</a></li>
+                          <li><a class="" href=""><i class="fas fa-circle-info" aria-hidden="true"></i>About</a></li>
+                          <li><a class="" href=""><i class="fas fa-gears" aria-hidden="true"></i>Services</a></li>
+                          <li><a class="" href=""><i class="fas fa-box" aria-hidden="true"></i>Products</a></li>
+                          <li><a class="" href=""><i class="fas fa-newspaper" aria-hidden="true"></i>Insights</a></li>
+                          <li><a class="" href=""><i class="fas fa-envelope" aria-hidden="true"></i>Contact</a></li>
+                          <li class="nav-auth"><a href="">Staff sign in</a></li>
+                      </ul>
+                  </nav>
+              </div>
+          </header>
+          
+          <section class="hero"><div class="hero__inner">
+              <div class="hero__copy"><p class="eyebrow">Atlantic Oil & Lubricants</p>
+                  <h1>Reliable lubrication for every journey and every machine</h1>
+                  <p>High-quality lubricants and dependable solutions for vehicles, industrial machinery, and transport.</p>
+                  <div class="hero__actions"><a class="hero-btn" href="">Explore our products <i class="fas fa-arrow-left" aria-hidden="true"></i></a><a class="button-secondary" href="">Contact us</a></div>
+              </div>
+              <div class="hero__media"><img src="products-all.webp" alt="A selection of Atlantic lubricants and motor oils"></div>
+          </div></section>
+          
+          <section class="section section--soft"><div class="container">
+              <div class="section-heading"><p class="eyebrow">Why Atlantic?</p><h2>Quality that protects your machinery</h2><p>Our commitment is built on lasting performance and customer trust.</p></div>
+              <div class="features-grid">
+                  
+          HTML
+          echo '@import "tailwindcss";' > atl.css
+          cat p1/server/public/css/style.css p1/server/resources/css/{home,public-refresh}.css >> atl.css
+          npx @tailwindcss/cli -i atl.css -o web/1/style.css
+          for i in 2 3 4; do
+          case $i in
+          2) src=p2/frontend/src; css=style; ext=tsx;;
+          3) src=p3/client/src; css=index; ext=jsx;;
+          4) src=p4/src; css=index; ext=jsx; cp -r p4/public/. web/4/;;
+          esac
+          echo '<!doctype html><meta charset=utf-8><link rel="stylesheet" href="style.css"><div id="root"></div><script src="app.js"></script>' > web/$i/index.html
+          npx esbuild $src/main.$ext --bundle --jsx=automatic --define:import.meta.env='{"VITE_API_URL":"http://localhost:8080"}' --loader:.jpg=dataurl --loader:.png=dataurl --loader:.svg=dataurl --outfile=web/$i/app.js
+          npx @tailwindcss/cli -i $src/$css.css -o web/$i/style.css
+          cat web/$i/app.css >> web/$i/style.css
+          done
+          python3 -m http.server 8080 -d web &
+          node <<'JS'
+          const {chromium}=require("playwright");
+          (async()=>{
+          const b=await chromium.launch({channel:'chrome'});
+          for(const i of [1,2,3,4]){
+          const p=await b.newPage({viewport:{width:1440,height:900},colorScheme:i>2?'dark':'light'});
+          p.on('pageerror',e=>console.log(e.message));
+          await p.route('**/*',r=>r.request().url().startsWith('http://localhost:8080/')?r.continue():r.abort());
+          if(i===2)await p.addInitScript(()=>{
+            const summary={observations:12410,stations:34,temperature:15.3,humidity:48,rainfall:326,wind:12,pressure:1012,events:82,event_rate:6.61};
+            const provinces=["Kabul","Kandahar","Herat","Balkh","Helmand","Nangarhar"];
+            window.fetch=async path=>({ok:true,json:async()=>path.includes("metadata")?{years:[2025],provinces}:{mode:"demo",summary,monthly:[2,5,11,16,21,26,29,27,21,15,8,3].map((temperature,i)=>({month:new Date(2025,i,1).toLocaleString("en",{month:"short"}),temperature})),provinces:provinces.map((province,i)=>({province,temperature:[12,19,14,16,20,18][i]})),seasonal:["Winter","Spring","Summer","Autumn"].map((season,i)=>({season,temperature:[3,16,27,15][i]})),quality:[],event_types:[]}});
+          
+          });
+          await p.goto('http://localhost:8080/'+i+'/');
+          await p.waitForTimeout(3100);
+          const label=await p.locator('body').innerText();console.log(label.slice(0,300));if(label.length<20)throw Error('empty capture '+i);
+          await p.screenshot({path:'shots/'+i+'.jpg',quality:92});
+          }
+          await b.close()
+          })().catch(e=>{console.error(e);process.exit(1)})
+          JS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: profile-captures
+          path: shots/
+          retention-days: 1
