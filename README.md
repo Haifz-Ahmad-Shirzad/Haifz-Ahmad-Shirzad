@@ -6,7 +6,7 @@
 
 Kandahar University · Afghanistan
 
-<a href="https://hafiz-portfolio-website.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-047857?style=for-the-badge" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/hafiz-ahmad-shirzad-297868335/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a> <a href="mailto:hafizahmadshirzad@gmail.com"><img src="https://img.shields.io/badge/Email-0B1730?style=for-the-badge" alt="Email"></a>
+<a href="https://hafiz-portfolio-website.vercel.app/" title="Visit my portfolio"><img src="assets/links/portfolio.svg" alt="Visit my portfolio" width="146"></a> &nbsp; <a href="https://www.linkedin.com/in/hafiz-ahmad-shirzad-297868335/" title="Connect on LinkedIn"><img src="assets/links/linkedin.svg" alt="Connect on LinkedIn" width="138"></a> &nbsp; <a href="mailto:hafizahmadshirzad@gmail.com" title="Email Hafiz Ahmad Shirzad"><img src="assets/links/email.svg" alt="Email Hafiz Ahmad Shirzad" width="120"></a>
 
 </div>
 
@@ -117,8 +117,7 @@ Select a card to open the project or expand its details to explore the implement
 <tr>
 <td width="50%" align="center" valign="top">
 <a href="https://atlantic-oil-lubricants.up.railway.app/"><img src="assets/cards/atlantic.webp" width="100%" alt="Atlantic Oil &amp; Lubricants • Business management • Laravel · PostgreSQL · Blade"></a>
-<br>
-<a href="https://atlantic-oil-lubricants.up.railway.app/"><strong>Live site ↗</strong></a> · <a href="https://github.com/Haifz-Ahmad-Shirzad/Sarafi-Management-System">Code</a> · <a href="assets/projects/atlantic.jpg">Screenshot</a>
+<p><a href="https://atlantic-oil-lubricants.up.railway.app/" title="Open Atlantic Oil &amp; Lubricants live demo"><img src="assets/links/live.svg" alt="Open Atlantic Oil &amp; Lubricants live demo" width="118"></a> &nbsp; <a href="https://github.com/Haifz-Ahmad-Shirzad/Sarafi-Management-System" title="View Atlantic Oil &amp; Lubricants source code"><img src="assets/links/code.svg" alt="View Atlantic Oil &amp; Lubricants source code" width="116"></a> &nbsp; <a href="assets/projects/atlantic.jpg" title="Preview Atlantic Oil &amp; Lubricants screenshot"><img src="assets/links/preview.svg" alt="Preview Atlantic Oil &amp; Lubricants screenshot" width="105"></a></p>
 <details>
 <summary>Project details</summary>
 <p align="left"><strong>Atlantic Oil &amp; Lubricants</strong><br>Explore the product catalog on the Railway site. In the staff portal, warehouse teams receive stock, sales staff process returns, and accountants export reports to PDF or Excel.</p>
@@ -126,8 +125,7 @@ Select a card to open the project or expand its details to explore the implement
 </td>
 <td width="50%" align="center" valign="top">
 <a href="https://afghanistan-weather-analytics-front.vercel.app/#warehouse"><img src="assets/cards/weather.webp" width="100%" alt="Afghanistan Weather Analytics • Data engineering • Python · SQL Server · FastAPI · React"></a>
-<br>
-<a href="https://afghanistan-weather-analytics-front.vercel.app/#warehouse"><strong>Warehouse ↗</strong></a> · <a href="https://github.com/Haifz-Ahmad-Shirzad/afghanistan-weather-analytics">Code</a> · <a href="assets/projects/weather.jpg">Screenshot</a>
+<p><a href="https://afghanistan-weather-analytics-front.vercel.app/#warehouse" title="Open Afghanistan Weather Analytics live demo"><img src="assets/links/live.svg" alt="Open Afghanistan Weather Analytics live demo" width="118"></a> &nbsp; <a href="https://github.com/Haifz-Ahmad-Shirzad/afghanistan-weather-analytics" title="View Afghanistan Weather Analytics source code"><img src="assets/links/code.svg" alt="View Afghanistan Weather Analytics source code" width="116"></a> &nbsp; <a href="assets/projects/weather.jpg" title="Preview Afghanistan Weather Analytics screenshot"><img src="assets/links/preview.svg" alt="Preview Afghanistan Weather Analytics screenshot" width="105"></a></p>
 <details>
 <summary>Project details</summary>
 <p align="left"><strong>Afghanistan Weather Analytics</strong><br>The warehouse view traces synthetic observations from source records through the Bronze, Silver, and Gold layers. The pipeline cleans and groups readings for comparisons across provinces and seasons.</p>
@@ -137,8 +135,7 @@ Select a card to open the project or expand its details to explore the implement
 <tr>
 <td width="50%" align="center" valign="top">
 <a href="https://zirak-ai.b12sites.com/"><img src="assets/cards/zirak.webp" width="100%" alt="Zirak AI • Conversational AI • React · Node.js · Express · Gemini"></a>
-<br>
-<a href="https://zirak-ai.b12sites.com/"><strong>UI demo ↗</strong></a> · <a href="https://github.com/Haifz-Ahmad-Shirzad/zirak-ai">Code</a> · <a href="assets/projects/zirak.jpg">Screenshot</a>
+<p><a href="https://zirak-ai.b12sites.com/" title="Open Zirak AI live demo"><img src="assets/links/live.svg" alt="Open Zirak AI live demo" width="118"></a> &nbsp; <a href="https://github.com/Haifz-Ahmad-Shirzad/zirak-ai" title="View Zirak AI source code"><img src="assets/links/code.svg" alt="View Zirak AI source code" width="116"></a> &nbsp; <a href="assets/projects/zirak.jpg" title="Preview Zirak AI screenshot"><img src="assets/links/preview.svg" alt="Preview Zirak AI screenshot" width="105"></a></p>
 <details>
 <summary>Project details</summary>
 <p align="left"><strong>Zirak AI</strong><br>The demo shows the chat interface. In the full-stack application, users can search earlier conversations and select a provider. The Express API routes messages to services including OpenAI and Gemini.</p>
@@ -146,8 +143,7 @@ Select a card to open the project or expand its details to explore the implement
 </td>
 <td width="50%" align="center" valign="top">
 <a href="https://hafiz-portfolio-website.vercel.app/"><img src="assets/cards/portfolio.webp" width="100%" alt="Personal Portfolio • Frontend development • React · Tailwind CSS · Vite · EmailJS"></a>
-<br>
-<a href="https://hafiz-portfolio-website.vercel.app/"><strong>Live site ↗</strong></a> · <a href="https://github.com/Haifz-Ahmad-Shirzad/HafizPortfolioWebsite">Code</a> · <a href="assets/projects/portfolio.jpg">Screenshot</a>
+<p><a href="https://hafiz-portfolio-website.vercel.app/" title="Open Personal Portfolio live demo"><img src="assets/links/live.svg" alt="Open Personal Portfolio live demo" width="118"></a> &nbsp; <a href="https://github.com/Haifz-Ahmad-Shirzad/HafizPortfolioWebsite" title="View Personal Portfolio source code"><img src="assets/links/code.svg" alt="View Personal Portfolio source code" width="116"></a> &nbsp; <a href="assets/projects/portfolio.jpg" title="Preview Personal Portfolio screenshot"><img src="assets/links/preview.svg" alt="Preview Personal Portfolio screenshot" width="105"></a></p>
 <details>
 <summary>Project details</summary>
 <p align="left"><strong>Personal Portfolio</strong><br>Visitors can filter featured projects, switch themes, download my CV, and use the contact form. The site stores the theme preference locally and sends form submissions through EmailJS.</p>
@@ -157,8 +153,7 @@ Select a card to open the project or expand its details to explore the implement
 <tr>
 <td width="50%" align="center" valign="top">
 <a href="https://hafiz-portfolio-website.vercel.app/#projects"><img src="assets/cards/pharmacy.webp" width="100%" alt="Pharmaceutical Wholesale • Inventory management • React · Express · PostgreSQL · Prisma"></a>
-<br>
-<a href="https://hafiz-portfolio-website.vercel.app/#projects"><strong>Portfolio ↗</strong></a> · <a href="assets/cards/pharmacy.webp">Diagram</a>
+<p><a href="https://hafiz-portfolio-website.vercel.app/#projects" title="View Pharmaceutical Wholesale in portfolio"><img src="assets/links/project.svg" alt="View Pharmaceutical Wholesale in portfolio" width="118"></a> &nbsp; <a href="assets/cards/pharmacy.webp" title="Open Pharmaceutical Wholesale diagram"><img src="assets/links/diagram.svg" alt="Open Pharmaceutical Wholesale diagram" width="105"></a></p>
 <details>
 <summary>Project details</summary>
 <p align="left"><strong>Pharmaceutical Wholesale</strong><br>The Pharmaceutical Wholesale Management System connects supplier records, purchases, and inventory. Staff sign in with role-based permissions to manage products and track stock through a REST API.</p>
@@ -166,8 +161,7 @@ Select a card to open the project or expand its details to explore the implement
 </td>
 <td width="50%" align="center" valign="top">
 <a href="https://hafiz-portfolio-website.vercel.app/#projects"><img src="assets/cards/hewad.webp" width="100%" alt="Hewad Wadan Construction • Final-year project • Web &amp; mobile · 3D plans · Payments"></a>
-<br>
-<a href="https://hafiz-portfolio-website.vercel.app/#projects"><strong>Portfolio ↗</strong></a> · <a href="assets/cards/hewad.webp">Diagram</a>
+<p><a href="https://hafiz-portfolio-website.vercel.app/#projects" title="View Hewad Wadan Construction in portfolio"><img src="assets/links/project.svg" alt="View Hewad Wadan Construction in portfolio" width="118"></a> &nbsp; <a href="assets/cards/hewad.webp" title="Open Hewad Wadan Construction diagram"><img src="assets/links/diagram.svg" alt="Open Hewad Wadan Construction diagram" width="105"></a></p>
 <details>
 <summary>Project details</summary>
 <p align="left"><strong>Hewad Wadan Construction</strong><br>My proposed web and mobile application for Hewad Wadan Construction Company matches house plans to land area, room count, and budget. Planned features include 2D and 3D previews, engineer feedback, and test payments.</p>
@@ -177,8 +171,7 @@ Select a card to open the project or expand its details to explore the implement
 <tr>
 <td width="50%" align="center" valign="top">
 <a href="https://virtual-r-hafiz.vercel.app/"><img src="assets/cards/virtualr.webp" width="100%" alt="VirtualR • Landing page • React · Vite · Tailwind CSS"></a>
-<br>
-<a href="https://virtual-r-hafiz.vercel.app/"><strong>Live site ↗</strong></a> · <a href="https://github.com/Haifz-Ahmad-Shirzad/VirtualRHafiz">Code</a> · <a href="assets/projects/virtualr.jpg">Screenshot</a>
+<p><a href="https://virtual-r-hafiz.vercel.app/" title="Open VirtualR live demo"><img src="assets/links/live.svg" alt="Open VirtualR live demo" width="118"></a> &nbsp; <a href="https://github.com/Haifz-Ahmad-Shirzad/VirtualRHafiz" title="View VirtualR source code"><img src="assets/links/code.svg" alt="View VirtualR source code" width="116"></a> &nbsp; <a href="assets/projects/virtualr.jpg" title="Preview VirtualR screenshot"><img src="assets/links/preview.svg" alt="Preview VirtualR screenshot" width="105"></a></p>
 <details>
 <summary>Project details</summary>
 <p align="left"><strong>VirtualR</strong><br>This responsive landing page introduces a virtual reality development toolkit. Visitors can explore its features, workflow, pricing, and testimonials.</p>
@@ -186,8 +179,7 @@ Select a card to open the project or expand its details to explore the implement
 </td>
 <td width="50%" align="center" valign="top">
 <a href="https://haifz-ahmad-shirzad.github.io/atlantic-oil-website/"><img src="assets/cards/atlantic-site.webp" width="100%" alt="Atlantic Oil Website • Pashto website • HTML · CSS · JavaScript · GitHub Pages"></a>
-<br>
-<a href="https://haifz-ahmad-shirzad.github.io/atlantic-oil-website/"><strong>Live site ↗</strong></a> · <a href="https://github.com/Haifz-Ahmad-Shirzad/atlantic-oil-website">Code</a> · <a href="assets/projects/atlantic-site.jpg">Screenshot</a>
+<p><a href="https://haifz-ahmad-shirzad.github.io/atlantic-oil-website/" title="Open Atlantic Oil Website live demo"><img src="assets/links/live.svg" alt="Open Atlantic Oil Website live demo" width="118"></a> &nbsp; <a href="https://github.com/Haifz-Ahmad-Shirzad/atlantic-oil-website" title="View Atlantic Oil Website source code"><img src="assets/links/code.svg" alt="View Atlantic Oil Website source code" width="116"></a> &nbsp; <a href="assets/projects/atlantic-site.jpg" title="Preview Atlantic Oil Website screenshot"><img src="assets/links/preview.svg" alt="Preview Atlantic Oil Website screenshot" width="105"></a></p>
 <details>
 <summary>Project details</summary>
 <p align="left"><strong>Atlantic Oil Website</strong><br>The original static website presents products, services, and company information in Pashto. It uses a right-to-left layout and runs on GitHub Pages.</p>
@@ -196,7 +188,7 @@ Select a card to open the project or expand its details to explore the implement
 </tr>
 </table>
 
-[Browse all repositories ↗](https://github.com/Haifz-Ahmad-Shirzad?tab=repositories)
+<div align="center"><a href="https://github.com/Haifz-Ahmad-Shirzad?tab=repositories" title="Browse all repositories"><img src="assets/links/repos.svg" alt="Browse all repositories" width="186"></a></div>
 
 ## Engineering practices
 
@@ -215,4 +207,6 @@ I’m studying Laravel queues, database indexing, and system design to improve h
 
 I’m open to software engineering roles and collaboration on full-stack projects.
 
-[Portfolio](https://hafiz-portfolio-website.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/hafiz-ahmad-shirzad-297868335/) · [hafizahmadshirzad@gmail.com](mailto:hafizahmadshirzad@gmail.com)
+<div align="center">
+<a href="https://hafiz-portfolio-website.vercel.app/" title="Visit my portfolio"><img src="assets/links/portfolio.svg" alt="Visit my portfolio" width="146"></a> &nbsp; <a href="https://www.linkedin.com/in/hafiz-ahmad-shirzad-297868335/" title="Connect on LinkedIn"><img src="assets/links/linkedin.svg" alt="Connect on LinkedIn" width="138"></a> &nbsp; <a href="mailto:hafizahmadshirzad@gmail.com" title="Email Hafiz Ahmad Shirzad"><img src="assets/links/email.svg" alt="Email Hafiz Ahmad Shirzad" width="120"></a>
+</div>

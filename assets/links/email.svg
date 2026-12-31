@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="44" viewBox="0 0 120 44" role="img" aria-label="Email">
+  <title>Email</title>
+  <defs><linearGradient id="bg" x2="1" y2=".6"><stop stop-color="#1c293f"/><stop offset="1" stop-color="#101624"/></linearGradient></defs>
+  <rect x=".5" y=".5" width="119" height="43" rx="22" fill="url(#bg)" stroke="#43536d"/>
+  <g transform="translate(16 12) scale(0.8333333333333334)" color="#64f4d2" stroke="#64f4d2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></g>
+  <text x="43" y="27.5" font-family="Arial, Liberation Sans, sans-serif" font-size="16" font-weight="bold" fill="#f8fbff">Email</text>
+</svg>
