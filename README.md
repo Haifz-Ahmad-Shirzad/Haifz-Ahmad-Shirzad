@@ -116,7 +116,7 @@ Select a screenshot to enlarge it or expand a project’s details to see how it 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="assets/projects/atlantic.jpg"><img src="assets/projects/atlantic.jpg" width="100%" alt="Atlantic’s public Pashto website showing lubricant products"></a>
+<a href="assets/projects/atlantic.jpg"><img src="assets/projects/atlantic.jpg" width="100%" alt="Atlantic Oil &amp; Lubricants homepage on Railway with engine oils and industrial grease"></a>
 <p><sub>BUSINESS SOFTWARE</sub></p>
 <h3><a href="https://github.com/Haifz-Ahmad-Shirzad/Sarafi-Management-System">Atlantic Oil &amp; Lubricants</a></h3>
 <p>The public site showcases lubricants. The Laravel management system tracks stock, sales, returns, and supplier balances.</p>
@@ -125,7 +125,7 @@ Select a screenshot to enlarge it or expand a project’s details to see how it 
 <summary><strong>How staff use the system</strong></summary>
 <p>Warehouse staff record incoming stock. Sales staff handle orders and returns. Accountants filter reports by date and export them as PDF or Excel files.</p>
 </details>
-<p><a href="https://github.com/Haifz-Ahmad-Shirzad/Sarafi-Management-System"><img src="https://img.shields.io/badge/Source_code-0B1730?style=for-the-badge" alt="Source code"></a> <a href="https://haifz-ahmad-shirzad.github.io/atlantic-oil-website/"><img src="https://img.shields.io/badge/Public_site-047857?style=for-the-badge" alt="Public site"></a></p>
+<p><a href="https://github.com/Haifz-Ahmad-Shirzad/Sarafi-Management-System"><img src="https://img.shields.io/badge/Source_code-0B1730?style=for-the-badge" alt="Source code"></a> <a href="https://atlantic-oil-lubricants.up.railway.app/"><img src="https://img.shields.io/badge/Live_site-047857?style=for-the-badge" alt="Live site"></a></p>
 </td>
 <td width="50%" valign="top">
 <a href="assets/projects/weather.jpg"><img src="assets/projects/weather.jpg" width="100%" alt="Afghanistan Weather Analytics data warehouse architecture"></a>
